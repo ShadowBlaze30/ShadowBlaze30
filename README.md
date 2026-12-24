@@ -1,16 +1,33 @@
-## Hi there 👋
+# Morning, I'm ShadowBlaze30 🍕
 
-<!--
-**ShadowBlaze30/ShadowBlaze30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Writing more JavaScript
 
-Here are some ideas to get you started:
+> Machine learning engineer | C++ & Python. Writing more OCaml. Enjoys gardening and hot sauce. Conversational Spanish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 📚 Learning OCaml and Perl
+- 🧪 Exploring Linux
+
+### Quick intro
+
+- 🔭 Currently building a browser extension
+- ⚡ Loves kayaking
+- 📍 Based in St. Louis, US
+- 💬 Ask me about web performance
+
+### Interests
+
+- performance
+- testing
+
+### Daily drivers
+
+- `Python & Django`
+- `Python, Go & Rust`
+- `TypeScript & Next.js`
+- `Scala`
+- `C & Linux`
+- `Bash`
+
+_Thanks for reading — feel free to look around._
